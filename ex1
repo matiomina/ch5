@@ -1,0 +1,15 @@
+def greet(name):
+    return f"Hello, {name}!"
+
+def square(n):
+    return n * n
+
+def is_even(n):
+    return n % 2 == 0
+
+
+  import my_utils
+
+print(my_utils.greet("Alice"))
+print(my_utils.square(7))
+print(my_utils.is_even(10))

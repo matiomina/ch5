@@ -1,0 +1,17 @@
+import sys
+
+if len(sys.argv) < 2:
+    print(f"Usage: {sys.argv[0]} num1 num2 ...")
+    sys.exit(1)
+
+try:
+    numbers = [float(arg) for arg in sys.argv[1:]]
+except ValueError:
+    print("Error: all arguments must be numbers.")
+    sys.exit(1)
+
+total = sum(numbers)
+average = total / len(numbers)
+
+print("Sum:    ", total)
+print("Average:", average)

@@ -1,0 +1,15 @@
+def greet(name):
+    return f"Hey {name}, welcome to the other module!"
+
+def cube(n):
+    return n ** 3
+
+    import my_utils
+import other_utils
+
+print(my_utils.greet("Alice"))
+print(other_utils.greet("Alice"))
+
+print(my_utils.square(4))
+print(my_utils.is_even(4))
+print(other_utils.cube(3))
